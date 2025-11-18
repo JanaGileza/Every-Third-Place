@@ -1,0 +1,17 @@
+{
+  "textQuery": "coffee",
+  "languageCode": "en",
+  "regionCode": "US",
+  "includedType": "internet_cafe",
+  "openNow": false,
+  "strictTypeFiltering": true,
+  "locationBias": {
+    "circle": {
+        "center": {
+        "latitude": 40.75931,
+        "longitude": -73.98617
+        },
+        "radius": 500.0
+    }
+ }
+}
